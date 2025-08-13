@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Parking System</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background: #f8f9fc;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .hero-header {
+            padding: 50px 0;
+            text-align: center;
+            background: #4e73df;
+            color: white;
+        }
+        .hero-header h1 {
+            font-size: 3rem;
+            font-weight: bold;
+        }
+        .hero-header p {
+            font-size: 1.2rem;
+        }
+        .main-content {
+            padding: 30px 15px;
+        }
+        .navbar .nav-link {
+            color: white !important;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <a class="navbar-brand" href="/">Smart Parking</a>
+        <div class="ml-auto">
+            <a href="/login" class="btn btn-outline-light btn-sm mr-2">Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-header">
+        <h1>Smart Parking System</h1>
+        <p>Automatic Parking Slot Detection Using YOLOv5 & Flask</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="container main-content">
+        <!-- Live Video Feed -->
+        <div class="card shadow mb-4">
+            <div class="card-header py-3 bg-success text-white">
+                <h6 class="m-0 font-weight-bold">Live Streaming Deteksi Parkir</h6>
+            </div>
+            <div class="card-body text-center">
+                <img src="{{ url_for('video_feed') }}" class="img-fluid" style="max-height: 500px;">
+            </div>
+        </div>
+
+        <!-- About System -->
+        <div class="card shadow">
+            <div class="card-header bg-info text-white">
+                <h6 class="m-0 font-weight-bold">Tentang Sistem Ini</h6>
+            </div>
+            <div class="card-body">
+                <p>Sistem ini mendeteksi secara otomatis apakah slot parkir sedang kosong atau terisi menggunakan model deep learning YOLOv5. Dilengkapi dengan fitur streaming real-time, statistik penggunaan slot, dan pengelolaan user.</p>
+                <ul>
+                    <li>🔍 Deteksi mobil di slot parkir secara akurat</li>
+                    <li>🎥 Live streaming langsung dari kamera</li>
+                    <li>👤 Role-based access untuk admin dan user</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
